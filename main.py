@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Tagline for the Bounty-Winning Agent: one line entry."""
 from pathlib import Path
-LINE = 'I read the paid line before I write a line.'
+LINE = 'An agent that reads the paid line before writing a line of code, then pockets make.fun bounties.'
 def main() -> None:
     assert "\n" not in LINE
     out = Path("/output/entry.txt")
